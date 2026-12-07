@@ -17,4 +17,4 @@ I am **Muhammed Şerbetçioğlu**, a third-year **Computer Engineering** student
 ## Contact
 
 - **Email:** [serbetcimuhammed@gmail.com](mailto:serbetcimuhammed@gmail.com)
-- **GitHub:** [Muhammed-Serbetcioglu](https://github.com/Muhammed-Serbetcioglu)
+- **GitHub:** [mserbetcioglu](https://github.com/mserbetcioglu)
