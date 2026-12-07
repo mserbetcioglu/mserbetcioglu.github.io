@@ -1,0 +1,11 @@
+title: Muhammed Şerbetçioğlu
+email: serbetcimuhammed@gmail.com
+description: >-
+  Personal website of Muhammed Şerbetçioğlu. 3rd-year Computer Engineering
+  student interested in Programming, Game Development, and Automation.
+github_username: Muhammed-Serbetcioglu
+theme: minima
+
+header_pages:
+  - about.md
+  - presentation-topic.md
